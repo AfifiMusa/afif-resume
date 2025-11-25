@@ -9,5 +9,5 @@ import {RouterLink, RouterOutlet} from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('my-resume-angular');
+  protected readonly title = signal('afif-resume');
 }
